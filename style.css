@@ -1,0 +1,43 @@
+body {
+    background-color: #f4f4f4;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding-top: 50px;
+}
+
+h1 {
+    color: #333;
+}
+textarea {
+    width: 400px;
+    height: 120px;
+    padding: 10px;
+    font-size: 16px;
+}
+button {
+    display: block;
+    margin: 15px auto;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+#notesContainer {
+    margin-top: 20px;
+}
+
+#notesContainer p {
+    background: white;
+    width: 400px;
+    margin: 10px auto;
+    padding: 12px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+#notesContainer div {
+    background: white;
+    width: 400px;
+    margin: 10px auto;
+    padding: 12px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
